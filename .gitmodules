@@ -4,3 +4,6 @@
 [submodule "billing-app"]
 	path = billing-app
 	url = https://github.com/ismailsayen/billing-app.git
+[submodule "inventory-app"]
+	path = inventory-app
+	url = https://github.com/ismailsayen/inventory-app.git
