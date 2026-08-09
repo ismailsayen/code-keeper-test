@@ -1,0 +1,3 @@
+[submodule "api-gateway-app"]
+	path = api-gateway-app
+	url = https://github.com/ismailsayen/api-gateway-app.git
